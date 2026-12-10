@@ -66,8 +66,8 @@ HengSeng_Project/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd HengSeng_Project
+git clone https://github.com/yashita-rao/HengSeng-Sentiment-Price-Prediction-Agent.git
+cd HengSeng-Sentiment-Price-Prediction-Agent
 ```
 
 ### 2. Create a virtual environment
