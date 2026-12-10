@@ -1,0 +1,48 @@
+
+# API credentials and secrets
+.env
+.env.*
+!.env.example
+secrets/
+secrets.*
+credentials/
+credentials.json
+token.json
+*.pem
+*.key
+*.p12
+*.pfx
+.streamlit/secrets.toml
+
+# Python environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local/private data
+data/raw/
+data/private/
+
+# Model artifacts
+*.pkl
+*.joblib
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+# Generated datasets and reports
+data/processed/
+reports/*.csv

@@ -1,0 +1,9 @@
+pandas
+numpy
+requests
+python-dotenv
+yfinance
+scikit-learn
+streamlit
+plotly
+pytest
