@@ -202,9 +202,8 @@ These results indicate weak predictive performance. They do not establish a prof
 
 ## Testing
 
-The current automated test suite contains 30 tests.
-
-Latest result: **30 passed**.
+The automated test suite contains 35 tests.
+Latest result: 35 passed.
 
 ## Future Improvements
 
