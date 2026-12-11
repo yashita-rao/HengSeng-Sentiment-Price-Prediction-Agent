@@ -15,15 +15,28 @@ st.caption("Hong Kong and South Korea | Experimental research dashboard")
 
 BASE_DIR = Path(__file__).resolve().parents[1]
 
+
 summary_path = BASE_DIR / "reports" / "asset_summary.csv"
 prediction_path = BASE_DIR / "reports" / "next_day_predictions.csv"
 
-if not summary_path.exists() or not prediction_path.exists():
-    st.error("Required report files are missing. Run the analysis modules first.")
-    st.stop()
+if summary_path.exists() and prediction_path.exists():
+    summary = pd.read_csv(summary_path)
+    predictions = pd.read_csv(prediction_path)
+    demo_mode = False
+else:
+    from dashboard.demo_data import get_demo_data
 
-summary = pd.read_csv(summary_path)
-predictions = pd.read_csv(prediction_path)
+    summary, predictions = get_demo_data()
+    demo_mode = True
+
+if demo_mode:
+    st.info(
+        "DEMO MODE: Synthetic demonstration data is being displayed. "
+        "These are not real market prices or predictions."
+    )
+else:
+    st.success("LOCAL REPORT MODE: Showing locally generated reports.")
+
 
 st.warning(
     "Real social and news sentiment collection has not been performed. "
